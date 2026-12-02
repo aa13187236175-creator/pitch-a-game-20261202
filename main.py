@@ -2,7 +2,8 @@
 """Pitch a Game in One Line — make.fun entry.
 
 Writes a single one-line pitch for an original game idea
-to /output/entry.txt.
+to /output/entry.txt. The pitch names the game, casts the player
+as the janitor, and lets the alarm do the selling.
 """
 
 import os
